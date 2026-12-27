@@ -1,0 +1,19 @@
+अपलोड का क्रम (ऊपर से नीचे)
+
+A. Supabase
+1. supabase/schema.sql  -> SQL Editor में पेस्ट करके Run
+2. supabase/functions/verify-upload-code/index.ts  -> Edge Function "verify-upload-code" में पेस्ट करके Deploy, फिर "Verify JWT" बंद
+3. Project URL और publishable key कॉपी करें
+
+B. GitHub (public repository: cyber-bee)
+4. index.html
+5. style.css
+6. script.js
+7. config.js  (अपलोड के बाद पेंसिल दबाकर URL और publishable key भरें; secret key कभी नहीं)
+8. README.md
+9. Add file > Create new file > नाम: supabase/schema.sql > पेस्ट > Commit
+10. Add file > Create new file > नाम: supabase/functions/verify-upload-code/index.ts > पेस्ट > Commit
+
+C. लिंक चालू करें
+11. Settings > Pages > Deploy from a branch > main, / (root) > Save
+टेस्टिंग लिंक: https://आपका-यूज़रनेम.github.io/cyber-bee/

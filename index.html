@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyber Bee</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css"></head><body>
+<svg hidden><symbol id="bee" viewBox="0 0 120 90"><g fill="#9fe8ff55" stroke="#d8f6ff" stroke-width="1.5"><path class="wing" d="M52 34L30 4 6 8 4 22 22 34z"/><path class="wing" d="M68 34L90 4l24 4 2 14-18 12z"/><path class="wing" fill="none" d="M52 34L12 14M68 34l40-20"/></g><path d="M42 50L24 62l-4 14M78 50l18 12 4 14M46 60l-8 16M74 60l8 16" fill="none" stroke="#111" stroke-width="4"/><path d="M42 40h36l6 16-8 22-16 10-16-10-8-22z" fill="#8d949c" stroke="#111" stroke-width="3"/><path d="M38 52h44l-3 8H41zM45 68h30l-6 8H51z" fill="#ffc400" stroke="#111" stroke-width="2"/><circle cx="60" cy="45" r="6" fill="#111" stroke="#ffe600" stroke-width="2"/><path d="M48 18h24l8 9-7 13H47l-7-13z" fill="#ffc400" stroke="#111" stroke-width="3"/><path d="M45 25l11 3v5l-10-2zM75 25l-11 3v5l10-2z" fill="#00f0ff"/><path d="M52 18L44 6h-8M68 18L76 6h8" fill="none" stroke="#111" stroke-width="2.5"/><circle cx="36" cy="6" r="3" fill="#ff3b30"/><circle cx="84" cy="6" r="3" fill="#ff3b30"/></symbol></svg>
+<div id="bg" aria-hidden="true"></div>
+<header><a href="#top" class="logo">CYBER BEE</a>
+<nav><a href="#top">Home</a><a href="#upload">Upload</a><a href="#catalog">Catalog</a></nav></header>
+<main id="top">
+<h1>Welcome to CYBER BEE</h1>
+<section id="upload" class="panel"><h2>Upload</h2>
+<p>Anyone can upload. Posts are public and cannot be edited or deleted on this site.</p>
+<div class="grid4" id="types"><button data-t="video">Upload Video</button><button data-t="link">Upload Link</button><button data-t="apk">Upload APK</button><button data-t="photo">Upload Photo</button></div>
+<form id="upForm" hidden><h3 id="upName"></h3>
+<input id="title" placeholder="Title" maxlength="100" required>
+<textarea id="desc" placeholder="Description" maxlength="1000"></textarea>
+<input id="url" type="url" placeholder="https://example.com">
+<input id="file" type="file">
+<progress id="bar" max="100" value="0" hidden></progress>
+<button id="send">Upload</button><p id="upMsg" role="status"></p></form></section>
+<section id="catalog" class="panel"><h2>Latest Uploads</h2>
+<input id="search" type="search" placeholder="Search posts">
+<div class="grid4" id="filters"><button data-f="video">Videos</button><button data-f="link">Links</button><button data-f="apk">APKs</button><button data-f="photo">Photos</button></div>
+<p id="status">Loading posts…</p><div id="posts"></div><button id="more" hidden>Show more</button></section></main>
+<dialog id="viewer"><button id="close">Close</button><img id="full" alt=""></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="./config.js"></script><script src="./script.js"></script></body></html>
